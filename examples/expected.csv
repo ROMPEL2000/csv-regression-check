@@ -1,0 +1,4 @@
+ticket_id,status,priority
+001,new,high
+002,waiting,normal
+004,closed,low
